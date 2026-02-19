@@ -75,7 +75,7 @@
     "jest": "^27.5.1",
     "jest-environment-node": "^27.5.1",
     "jest-mock-extended": "^3.0.5",
-    "mockingoose": "^2.16.2",
+    "mockingoose": "^3.0.0",
     "mongodb-memory-server": "^8.3.0",
     "nodemon": "^2.0.15",
     "prettier": "^3.4.2",
